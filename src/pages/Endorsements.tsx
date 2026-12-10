@@ -6,6 +6,7 @@ const base = import.meta.env.BASE_URL
 const img = {
   hero: `${base}images/hero-endorsement2.webp`,
   heroWide: `${base}images/hero-endorsement2-wide.webp`,
+  jaredHaleck:        `${base}images/endorsement-jared-haleck.jpg`,
   jeffreyRobbins:     `${base}images/endorsement-jeffrey-robbins.jpg`,
   christineWhitlock:  `${base}images/endorsement-christine-whitlock.jpg`,
   danMartillotti:     `${base}images/endorsement-dan-martillotti.jpg`,
@@ -119,6 +120,18 @@ function Body() {
   return (
     <div className="bg-[#f9fafb] px-6 pb-16 pt-16 md:px-12 md:pb-20 md:pt-20 lg:pt-24 lg:pb-24">
       <div className="mx-auto flex max-w-[65ch] flex-col gap-10">
+
+        <Endorsement
+          avatar={img.jaredHaleck}
+          name="Jared Haleck"
+          title="Chief Product Officer at Tekmetric"
+          paragraphs={[
+            "I had the opportunity to work directly with Franck as Chief Product Officer at Tekmetric and came to appreciate his depth of expertise in product design, particularly his strength as a systems thinker.",
+            "Franck has great design instincts, a strong eye for detail, and an ability to work through complex design problems. One of his standout strengths is his ability to think beyond the immediate problem, anticipate edge cases, and reason through how design decisions will manifest themselves across a complex software platform. He brings a thoughtful, principled approach to establishing design patterns that can scale across a wide range of product experiences.",
+            "Franck also led on AI transformation of design, going beyond simply exploring the technology to building an AI-powered design harness to help both designers and non-designers prototype rapidly in our design system.",
+            "Franck cares deeply about his craft, holds himself and his work to a high standard, and brings a depth of knowledge and expertise across design systems, interaction patterns, and complex software experiences.",
+          ]}
+        />
 
         <Endorsement
           avatar={img.joelHarper}

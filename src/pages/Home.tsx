@@ -7,10 +7,16 @@ import UISpread from '@/components/spread/UISpread'
 const base = import.meta.env.BASE_URL
 
 // ---------------------------------------------------------------------------
-// Reviews — same order as /endorsements, starting with Joel
+// Reviews — same order as /endorsements, starting with Jared
 // ---------------------------------------------------------------------------
 
 const REVIEWS = [
+  {
+    quote: "Franck brings a depth of expertise in product design, particularly his strength as a systems thinker. He led the AI transformation of design, building an AI-powered design harness to help both designers and non-designers prototype rapidly.",
+    name: "Jared Haleck",
+    title: "Chief Product Officer at Tekmetric",
+    avatar: `${base}images/endorsement-jared-haleck.jpg`,
+  },
   {
     quote: "His skill and experience are awesome but my favorite part about Franck is how good a human he is. He is a natural leader and is always putting other people on the team first.",
     name: "Joel D Harper",
